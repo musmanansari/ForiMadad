@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "932108165219",
+    "project_id": "forimadad-88582",
+    "storage_bucket": "forimadad-88582.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932108165219:android:f171639b1c0fc671729856",
+        "android_client_info": {
+          "package_name": "com.forimadad.fori_madad"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "932108165219-dq6ne88cndh9bv9rsinjcnukfq2cl60c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAypKCw4s0gb-2lk1NHCyoOGQXUCC3Oy6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "932108165219-dq6ne88cndh9bv9rsinjcnukfq2cl60c.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "932108165219-aemnitqee9ku4s6jme3411sf9dsgpt7e.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.forimadad.foriMadad"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

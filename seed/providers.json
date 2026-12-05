@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Hassan Electric Services",
+    "phone": "+923001234567",
+    "skills": ["electrician", "ac_technician"],
+    "bio": "Expert electrician with 12+ years of experience. We handle wiring, short circuits, fans, inverters and complete AC installation & gas filling — all with a workmanship guarantee and same-day response in Gulberg and surrounding areas.",
+    "profileImageUrl": "https://i.pravatar.cc/400?img=12",
+    "rating": 4.9,
+    "latitude": 31.5204,
+    "longitude": 74.3587,
+    "address": "Shop #14, Main Boulevard, Gulberg III, Lahore",
+    "availabilityStatus": "Available Today"
+  },
+  {
+    "name": "Rahim Plumbing Works",
+    "phone": "+923004567890",
+    "skills": ["plumber"],
+    "bio": "Family-run plumbing team serving Lahore for 20 years. Leak repairs, bathroom fittings, water tanks, motors and complete plumbing installations. Fair, upfront pricing — no surprises.",
+    "profileImageUrl": "https://i.pravatar.cc/400?img=33",
+    "rating": 4.6,
+    "latitude": 31.4668,
+    "longitude": 74.3302,
+    "address": "Shop 22, Lakshmi Chowk, Ichhra, Lahore",
+    "availabilityStatus": "Available Today"
+  },
+  {
+    "name": "Ayesha Khan Academy",
+    "phone": "+923017654321",
+    "skills": ["tutor"],
+    "bio": "Qualified home tutor (MSc Mathematics) for Matric, FSc and O/A Level students. Individual attention, regular progress reports and flexible evening/weekend timings. First demo class is free.",
+    "profileImageUrl": "https://i.pravatar.cc/400?img=47",
+    "rating": 4.8,
+    "latitude": 31.5003,
+    "longitude": 74.3445,
+    "address": "House 12B, Garden Town, Lahore",
+    "availabilityStatus": "Available Weekends"
+  },
+  {
+    "name": "AliStyle Barbershop",
+    "phone": "+923218765432",
+    "skills": ["barber"],
+    "bio": "Premium grooming at neighbourhood prices. Haircuts, beard styling, facials and kids' cuts. Walk-ins welcome, or book a home visit for special occasions.",
+    "profileImageUrl": "https://i.pravatar.cc/400?img=59",
+    "rating": 4.7,
+    "latitude": 31.5162,
+    "longitude": 74.3396,
+    "address": "Shop 03, Liberty Market, Gulberg, Lahore",
+    "availabilityStatus": "Available Today"
+  },
+  {
+    "name": "CoolBreeze AC Services",
+    "phone": "+923339876543",
+    "skills": ["ac_technician", "electrician"],
+    "bio": "Certified AC technicians for split, inverter and window units — gas charging, deep cleaning, installation and repair. We also handle basic electrical fault-finding for free with any AC service.",
+    "profileImageUrl": "https://i.pravatar.cc/400?img=68",
+    "rating": 4.5,
+    "latitude": 31.4418,
+    "longitude": 74.4210,
+    "address": "House A-148, Block C, Johar Town, Lahore",
+    "availabilityStatus": "Busy Today"
+  },
+  {
+    "name": "ColorCraft Painters",
+    "phone": "+923451112233",
+    "skills": ["painter"],
+    "bio": "Interior & exterior painting with premium weather-guard paints, texture walls and wood polish. We protect your furniture, clean up after the job and offer a 6-month paint warranty.",
+    "profileImageUrl": "https://i.pravatar.cc/400?img=72",
+    "rating": 4.4,
+    "latitude": 31.4889,
+    "longitude": 74.3083,
+    "address": "P-75, Main Market, Model Town, Lahore",
+    "availabilityStatus": "Available Tomorrow"
+  },
+  {
+    "name": "SparkleHome Cleaning",
+    "phone": "+923209998877",
+    "skills": ["maid_cleaner"],
+    "bio": "Trained and verified cleaning staff for homes and offices — daily/weekly maid service, deep cleaning, kitchen & bathroom care and sofa/carpet shampooing. Background-verified and uniformed staff.",
+    "profileImageUrl": "https://i.pravatar.cc/400?img=32",
+    "rating": 4.9,
+    "latitude": 31.5730,
+    "longitude": 74.3920,
+    "address": "B-77, Y-Block, DHA Phase 3, Lahore",
+    "availabilityStatus": "Available Today"
+  }
+]
