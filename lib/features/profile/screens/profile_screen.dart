@@ -197,7 +197,7 @@ class _ProfileContent extends ConsumerWidget {
         const SizedBox(height: 28),
         const Center(
           child: Text(
-            'ForiMadad • Made with ❤️ in Lahore',
+            'ForiMadad • Made with 💛 in Lahore',
             style: TextStyle(fontSize: 11.5, color: AppColors.muted),
           ),
         ),
