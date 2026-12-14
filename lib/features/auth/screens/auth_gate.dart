@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-
+import 'verify_email_screen.dart';
 import '../../../shared/widgets/error_view.dart';
 import '../../home/screens/home_shell.dart';
 import '../providers/auth_providers.dart';
@@ -44,8 +44,11 @@ class _AuthGateState extends ConsumerState<AuthGate> {
     } else {
       child = authState.when(
         loading: () => const SplashScreen(),
-        data: (bool signedIn) =>
-            signedIn ? const HomeShell() : const LoginScreen(),
+        data: (bool signedIn) {
+          if (!signedIn) return const LoginScreen();
+          final bool verified = ref.watch(emailVerifiedProvider).value ?? false;
+          return verified ? const HomeShell() : const VerifyEmailScreen();
+        },
         error: (_, __) => ErrorView(
           message: 'Could not check your session.',
           onRetry: () => ref.invalidate(authStateProvider),

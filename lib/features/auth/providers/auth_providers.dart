@@ -16,6 +16,10 @@ final authStateProvider = StreamProvider<bool>((ref) {
   return ref.watch(authRepositoryProvider).watchAuthState();
 });
 
+final emailVerifiedProvider = StreamProvider<bool>((ref) {
+  return ref.watch(authRepositoryProvider).watchEmailVerified();
+});
+
 /// Handles sign-in / sign-up / sign-out and exposes user-friendly errors
 /// through `AsyncError` (mapped by [friendlyFirebaseError]).
 class AuthController extends AsyncNotifier<void> {
@@ -23,9 +27,7 @@ class AuthController extends AsyncNotifier<void> {
   Future<void> build() async {}
 
   Future<void> signIn(String email, String password) {
-    return _run(
-      () => ref.read(authRepositoryProvider).signIn(email, password),
-    );
+    return _run(() => ref.read(authRepositoryProvider).signIn(email, password));
   }
 
   Future<void> signUp({
@@ -60,5 +62,6 @@ class AuthController extends AsyncNotifier<void> {
   }
 }
 
-final authControllerProvider =
-    AsyncNotifierProvider<AuthController, void>(AuthController.new);
+final authControllerProvider = AsyncNotifierProvider<AuthController, void>(
+  AuthController.new,
+);

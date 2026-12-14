@@ -18,6 +18,7 @@ service cloud.firestore {
       match /reviews/{userId} {
         allow read: if true;
         allow create, update: if request.auth != null
+        && request.auth.token.email_verified == true
           && request.auth.uid == userId
           && request.resource.data.stars is int
           && request.resource.data.stars >= 1
@@ -29,6 +30,7 @@ service cloud.firestore {
     }
     match /suggestions/{id} {
       allow create: if request.auth != null
+        && request.auth.token.email_verified == true
         && request.resource.data.userId == request.auth.uid
         && request.resource.data.status == 'pending'
         && request.resource.data.shopName is string
